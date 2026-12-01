@@ -24,7 +24,7 @@ repos:
           - --files
         language: python
         additional_dependencies:
-          - poetry==2.5.1 # pypi
+          - poetry==2.5.2 # pypi
         files: ^(|.*/)pyproject\.toml$
       - id: uv-lock
         name: uv lock
@@ -33,7 +33,7 @@ repos:
           - --files
         language: python
         additional_dependencies:
-          - uv==0.13.5 # pypi
+          - uv==0.13.9 # pypi
         files: ^\.github/publish/pyproject\.toml$
       - id: pipenv-lock
         name: pipenv lock
@@ -92,13 +92,13 @@ repos:
       - id: mixed-line-ending
       - id: check-json
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.2
+    rev: v0.17.6
     hooks:
       - id: ruff-format
         args:
           - --line-length=110
   - repo: https://github.com/prospector-dev/prospector
-    rev: v1.20.0
+    rev: v1.20.1
     hooks:
       - id: prospector
         args:
@@ -109,8 +109,8 @@ repos:
         additional_dependencies:
           - prospector-profile-duplicated==1.12.0 # pypi
           - prospector-profile-utils==1.27.0 # pypi
-          - ruff==0.17.2 # pypi
-          - pylint[spelling]==4.1.3 # pypi
+          - ruff==0.17.6 # pypi
+          - pylint[spelling]==4.1.4 # pypi
         exclude: |-
           (?x)(
             ^tests?/?
@@ -128,8 +128,8 @@ repos:
           - --profile=utils:pre-commit
         additional_dependencies:
           - prospector-profile-utils==1.27.0 # pypi
-          - ruff==0.17.2 # pypi
-          - pylint[spelling]==4.1.3 # pypi
+          - ruff==0.17.6 # pypi
+          - pylint[spelling]==4.1.4 # pypi
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
     hooks:
@@ -142,7 +142,7 @@ repos:
     hooks:
       - id: prettier
         additional_dependencies:
-          - prettier@3.9.10 # npm
+          - prettier@3.10.1 # npm
           - prettier-plugin-sh@0.20.2 # npm
           - prettier-plugin-toml@4.1.0 # npm
         exclude: |-
@@ -159,7 +159,7 @@ repos:
     hooks:
       - id: git-check
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.38.2
+    rev: 0.39.0
     hooks:
       - id: check-github-workflows
       - id: check-github-actions
@@ -189,7 +189,7 @@ repos:
             |\.github/publish\.yaml
           )$
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 44.181.7
+    rev: 44.260.0
     hooks:
       - id: renovate-config-validator
   # - repo: https://github.com/sbrunner/python-versions-hook

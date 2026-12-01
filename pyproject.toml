@@ -21,7 +21,7 @@ version = "0.0.0"
 
 [tool.poetry.dependencies]
 python = ">=3.11,<4.0"
-PyYAML = "6.0.3"
+PyYAML = "6.0.4"
 ruamel-yaml = "0.19.1"
 multi-repo-automation = "1.9.1"
 prospector = "1.18.0"
@@ -30,8 +30,8 @@ prospector = "1.18.0"
 prospector = { version = "1.18.0", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
 prospector-profile-utils = "1.27.0"
 prospector-profile-duplicated = "1.12.0"
-pytest = "9.1.1"
-types-PyYAML = "6.0.12.20260906"
+pytest = "9.2.0"
+types-PyYAML = "6.0.12.20261122"
 ruff = "0.17.2"
 pylint = "4.1.3"
 

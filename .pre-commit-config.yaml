@@ -33,7 +33,7 @@ repos:
           - --files
         language: python
         additional_dependencies:
-          - uv==0.13.9 # pypi
+          - uv==0.13.10 # pypi
         files: ^\.github/publish/pyproject\.toml$
       - id: pipenv-lock
         name: pipenv lock
@@ -189,7 +189,7 @@ repos:
             |\.github/publish\.yaml
           )$
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 44.260.0
+    rev: 44.261.2
     hooks:
       - id: renovate-config-validator
   # - repo: https://github.com/sbrunner/python-versions-hook
